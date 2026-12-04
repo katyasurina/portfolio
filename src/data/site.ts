@@ -19,7 +19,7 @@ export const SITE: SiteConfig = {
   name: 'Катерина Суріна', // ← перевір, як писати ім'я
   role: 'Full-stack розробниця',
   email: 'surinakatya4@gmail.com',
-  telegram: '', // напр. https://t.me/твій_нік
+  telegram: 'https://t.me/raysinesa',
   instagram: '',
   github: 'https://github.com/katyasurina',
   linkedin: '',
