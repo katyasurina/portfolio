@@ -210,9 +210,6 @@ export const PROJECTS: Project[] = [
     image: '/assets/neorly.jpg',
     cover: '/assets/neorly-mockup.jpg',
     gallery: [
-      '/assets/neorly-landing-hero.jpg',
-      '/assets/neorly-landing-pipeline.jpg',
-      '/assets/neorly-landing-platform.jpg',
       '/assets/neorly-landing-cta.jpg',
       '/assets/neorly-auth.jpg',
       '/assets/neorly-dashboard.jpg',
@@ -225,11 +222,8 @@ export const PROJECTS: Project[] = [
       '/assets/neorly-review.jpg',
       '/assets/neorly-settings.jpg',
     ],
-    layout: ['full', 'half', 'half', 'full', 'full', 'full', 'full', 'full', 'full', 'half', 'half', 'half', 'half', 'full'],
+    layout: ['full', 'full', 'full', 'full', 'full', 'full', 'half', 'half', 'half', 'half', 'full'],
     captions: [
-      'Лендинг: перший екран із чітким обіцянням та двома діями — почати або дізнатися, як це працює',
-      'Блок «Як це працює»: три кроки від файлу до результату з живим превʼю кабінету',
-      'Можливості платформи: інтерактивні флешкартки, конспекти, тести й відстеження прогресу',
       'Фінальний заклик і блок з показниками покращення результатів',
       'Реєстрація: проста форма, після якої одразу відкривається кабінет',
       'Дашборд: кількість пакетів, карток і тестів та графік активності за тиждень',
