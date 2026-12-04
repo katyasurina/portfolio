@@ -220,9 +220,8 @@ export const PROJECTS: Project[] = [
       '/assets/neorly-study.jpg',
       '/assets/neorly-tests.jpg',
       '/assets/neorly-review.jpg',
-      '/assets/neorly-settings.jpg',
     ],
-    layout: ['full', 'full', 'full', 'full', 'full', 'full', 'half', 'half', 'half', 'half', 'full'],
+    layout: ['full', 'full', 'full', 'full', 'full', 'full', 'half', 'half', 'half', 'half'],
     captions: [
       'Фінальний заклик і блок з показниками покращення результатів',
       'Реєстрація: проста форма, після якої одразу відкривається кабінет',
@@ -234,7 +233,6 @@ export const PROJECTS: Project[] = [
       'Режим флешкарток: картка перевертається пробілом, відповідь «знаю» чи «не знаю» свайпом або стрілками',
       'Тести з варіантами відповіді: правильна й помилкова підсвічуються з поясненням',
       'Режим повторення карток з інтервальним повторенням',
-      'Налаштування акаунта й профілю',
     ],
     live: 'https://neorly.devs.li',
     repo: 'https://github.com/katyasurina/neorly',
